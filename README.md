@@ -49,22 +49,6 @@
       <img src="https://img.shields.io/github/last-commit/mimecaes/NetShield?style=flat-square&color=ffd8a8&label=actualizado" />
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/mimecaes/CodeBuddy">CodeBuddy</a></h3>
-      <p>Traductor de lenguaje natural a C++, con interfaz en Qt.</p>
-      <img src="https://img.shields.io/badge/C%2B%2B-fcc2d7?style=flat-square" /> <img src="https://img.shields.io/badge/Qt%20%2F%20QML-96f2d7?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mimecaes/CodeBuddy?style=flat-square&color=f783ac&label=estrellas" />
-      <img src="https://img.shields.io/github/last-commit/mimecaes/CodeBuddy?style=flat-square&color=ffd8a8&label=actualizado" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖌️ <a href="https://github.com/mimecaes/auto-aseprite">auto-aseprite</a></h3>
-      <p>Automatización en Python para Aseprite y pixel art.</p>
-      <img src="https://img.shields.io/badge/Python-d0bfff?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mimecaes/auto-aseprite?style=flat-square&color=f783ac&label=estrellas" />
-      <img src="https://img.shields.io/github/last-commit/mimecaes/auto-aseprite?style=flat-square&color=ffd8a8&label=actualizado" />
-    </td>
-  </tr>
 </table>
 
 ---
@@ -72,7 +56,7 @@
 ## 📂 Todos mis proyectos
 
 <details open>
-<summary><b>🛡️ Redes y seguridad</b> (clic para abrir o cerrar ✨)</summary>
+<summary><b>🛡️ Redes y seguridad</b></summary>
 <br/>
 
 | Proyecto | Descripción | Tech |
@@ -124,20 +108,12 @@
 ## 📊 Mis estadísticas
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mimecaes&theme=default" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mimecaes&theme=default" />
+  <img src="https://raw.githubusercontent.com/mimecaes/mimecaes/output/stats.svg" alt="Estadísticas de GitHub" />
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mimecaes&hide_border=true&background=fff0f6&ring=f783ac&fire=f06595&currStreakLabel=d6336c&sideLabels=5c3d4e&currStreakNum=5c3d4e&sideNums=5c3d4e&dates=a37b8c&locale=es" />
-</p>
-
-## 🐍 Mi serpiente de contribuciones
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mimecaes/mimecaes/output/github-snake-dark.svg" />
   <img width="100%" src="https://raw.githubusercontent.com/mimecaes/mimecaes/output/github-snake.svg" />
 </picture>
-
-<p align="center"><i>✿ gracias por visitar ✿</i></p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:c5f6fa,50:e5dbff,100:fcc2d7&height=120&section=footer" />
