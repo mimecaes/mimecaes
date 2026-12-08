@@ -43,51 +43,7 @@
   </tr>
 </table>
 
----
-
-## All my projects
-
-<details open>
-<summary><b>Networking and security</b></summary>
 <br/>
-
-| Project | Description | Tech |
-|---|---|---|
-| [NetWall](https://github.com/mimecaes/NetWall) | Firewall rule language that detects logical errors: contradictory, redundant or unreachable rules | ![C#](https://img.shields.io/badge/C%23-B46A72?style=flat-square&labelColor=2D3A47) ![Python](https://img.shields.io/badge/Python-A9B7C6?style=flat-square&labelColor=2D3A47) ![Nix](https://img.shields.io/badge/Nix-A8B58A?style=flat-square&labelColor=2D3A47) |
-| [NetShield](https://github.com/mimecaes/NetShield) | HTTP proxy server | ![Python](https://img.shields.io/badge/Python-A9B7C6?style=flat-square&labelColor=2D3A47) ![HTML](https://img.shields.io/badge/HTML-F7C8D3?style=flat-square&labelColor=2D3A47) ![CSS](https://img.shields.io/badge/CSS-A8B58A?style=flat-square&labelColor=2D3A47) |
-
-</details>
-
-<details>
-<summary><b>Languages and compilers</b></summary>
-<br/>
-
-| Project | Description | Tech |
-|---|---|---|
-| [CodeBuddy](https://github.com/mimecaes/CodeBuddy) | Natural language to C++ translator | ![C++](https://img.shields.io/badge/C%2B%2B-B46A72?style=flat-square&labelColor=2D3A47) ![Qt](https://img.shields.io/badge/Qt%20%2F%20QML-A8B58A?style=flat-square&labelColor=2D3A47) |
-| [NetWall](https://github.com/mimecaes/NetWall) | Domain-specific language for firewalls | ![C#](https://img.shields.io/badge/C%23-B46A72?style=flat-square&labelColor=2D3A47) |
-
-</details>
-
-<details>
-<summary><b>Tools and automation</b></summary>
-<br/>
-
-| Project | Description | Tech |
-|---|---|---|
-| [auto-aseprite](https://github.com/mimecaes/auto-aseprite) | Automation for Aseprite | ![Python](https://img.shields.io/badge/Python-A9B7C6?style=flat-square&labelColor=2D3A47) |
-
-</details>
-
-<details>
-<summary><b>Web</b></summary>
-<br/>
-
-| Project | Description | Tech |
-|---|---|---|
-| [mimeCV](https://github.com/mimecaes/mimeCV) | My online CV → [see it here](https://mimecaes.github.io/mimeCV/) | ![HTML](https://img.shields.io/badge/HTML-F7C8D3?style=flat-square&labelColor=2D3A47) ![CSS](https://img.shields.io/badge/CSS-A8B58A?style=flat-square&labelColor=2D3A47) |
-
-</details>
 
 <p align="center">
   <a href="https://github.com/mimecaes?tab=repositories">
