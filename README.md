@@ -22,7 +22,7 @@
     <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/mimecaes/NetWall">NetWall</a></h3>
       <a href="https://github.com/mimecaes/NetWall"><img width="100%" src="https://raw.githubusercontent.com/mimecaes/mimecaes/main/assets/netwall.png" alt="NetWall IDE simulation mode" /></a>
-      <p>Firewall rule language that catches contradictory, redundant and unreachable rules.</p>
+      <p>Firewall rule language that catches contradictory, redundant and unreachable rules, with its own IDE.</p>
     </td>
     <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/mimecaes/NetShield">NetShield</a></h3>
