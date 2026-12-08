@@ -10,7 +10,7 @@
 ### Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,py,cpp,qt,html,css,nix,git,github&perline=9" />
+  <img width="650" src="https://raw.githubusercontent.com/mimecaes/mimecaes/main/assets/tech-stack.svg" alt="Languages: C#, Python, C++. Web and APIs: HTML, CSS, Node.js, REST APIs. Databases: Oracle. Desktop and tools: Qt, Nix, Git, GitHub." />
 </p>
 
 ---
@@ -19,19 +19,13 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/mimecaes/NetWall">NetWall</a></h3>
-      <p>A programming language for firewall rules that detects logical security errors: contradictory, redundant or unreachable rules.</p>
-      <img src="https://img.shields.io/badge/C%23-B46A72?style=flat-square&labelColor=2D3A47" /> <img src="https://img.shields.io/badge/Python-A9B7C6?style=flat-square&labelColor=2D3A47" />
-      <img src="https://img.shields.io/github/stars/mimecaes/NetWall?style=flat-square&labelColor=2D3A47&color=B46A72&label=stars" />
-      <img src="https://img.shields.io/github/last-commit/mimecaes/NetWall?style=flat-square&labelColor=2D3A47&color=F7C8D3&label=last%20commit" />
+      <p>Firewall rule language that catches contradictory, redundant and unreachable rules.</p>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/mimecaes/NetShield">NetShield</a></h3>
-      <p>An HTTP proxy server built in Python, with its own web interface.</p>
-      <img src="https://img.shields.io/badge/Python-A9B7C6?style=flat-square&labelColor=2D3A47" /> <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-A8B58A?style=flat-square&labelColor=2D3A47" />
-      <img src="https://img.shields.io/github/stars/mimecaes/NetShield?style=flat-square&labelColor=2D3A47&color=B46A72&label=stars" />
-      <img src="https://img.shields.io/github/last-commit/mimecaes/NetShield?style=flat-square&labelColor=2D3A47&color=F7C8D3&label=last%20commit" />
+      <p>HTTP proxy server in Python with its own web dashboard.</p>
     </td>
   </tr>
 </table>
@@ -45,10 +39,6 @@
 </p>
 
 ---
-
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mimecaes&theme=default&bg_color=FFF7E6&title_color=B46A72&text_color=2D3A47&icon_color=B46A72&border_color=F7C8D3&chart_color=A8B58A" />
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mimecaes/mimecaes/output/github-snake-dark.svg" />
