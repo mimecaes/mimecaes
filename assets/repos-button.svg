@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="90" viewBox="0 0 340 90">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F7C8D3"/>
+      <stop offset="100%" stop-color="#A9B7C6"/>
+    </linearGradient>
+    <linearGradient id="press" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B46A72"/>
+      <stop offset="100%" stop-color="#2D3A47"/>
+    </linearGradient>
+    <clipPath id="pill"><rect x="40" y="14" width="260" height="54" rx="27"/></clipPath>
+  </defs>
+  <style>
+    .btn    { animation: btn 3.4s ease-in-out infinite; }
+    .shadow { animation: shadow 3.4s ease-in-out infinite; }
+    .tint   { opacity: 0; animation: tint 3.4s ease-in-out infinite; }
+    .rip    { opacity: 0; animation: rip 3.4s ease-out infinite; }
+    .rip2   { opacity: 0; animation: rip 3.4s ease-out .18s infinite; }
+    .label  { font: 700 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; letter-spacing: .4px; fill: #2D3A47; animation: ink 3.4s ease-in-out infinite; }
+    .mark   { fill: #2D3A47; animation: ink 3.4s ease-in-out infinite; }
+    .cur    { animation: cur 3.4s cubic-bezier(.45,0,.25,1) infinite; }
+    .curtip { animation: tap 3.4s ease-in-out infinite; transform-origin: 0 0; }
+    .spark  { opacity: 0; animation: spark 3.4s ease-out infinite; }
+    @keyframes btn    { 0%,34% { transform: translateY(0); } 38%,46% { transform: translateY(5px); } 54%,100% { transform: translateY(0); } }
+    @keyframes shadow { 0%,34% { opacity: 1; } 38%,46% { opacity: 0; } 54%,100% { opacity: 1; } }
+    @keyframes tint   { 0%,36% { opacity: 0; } 50%,70% { opacity: 1; } 88%,100% { opacity: 0; } }
+    @keyframes rip    { 0%,36% { transform: scale(0); opacity: .7; } 70% { transform: scale(16); opacity: 0; } 100% { transform: scale(16); opacity: 0; } }
+    @keyframes ink    { 0%,40% { fill: #2D3A47; } 50%,72% { fill: #FFF7E6; } 88%,100% { fill: #2D3A47; } }
+    @keyframes cur    { 0%,6% { transform: translate(90px, 40px); opacity: 0; } 12% { opacity: 1; } 32%,52% { transform: translate(0, 0); opacity: 1; } 75% { transform: translate(70px, 36px); opacity: 0; } 100% { transform: translate(90px, 40px); opacity: 0; } }
+    @keyframes tap    { 0%,34% { transform: scale(1); } 39%,45% { transform: scale(.82); } 50%,100% { transform: scale(1); } }
+    @keyframes spark  { 0%,40% { opacity: 0; transform: scale(.4); } 48% { opacity: 1; transform: scale(1); } 64%,100% { opacity: 0; transform: scale(1.4); } }
+  </style>
+
+  <!-- shadow under the button, hides when pressed -->
+  <rect class="shadow" x="40" y="19" width="260" height="54" rx="27" fill="#B46A72" fill-opacity=".55"/>
+
+  <g class="btn">
+    <g clip-path="url(#pill)">
+      <rect x="40" y="14" width="260" height="54" fill="url(#bg)"/>
+      <rect class="tint" x="40" y="14" width="260" height="54" fill="url(#press)"/>
+      <g transform="translate(228 44)">
+        <circle class="rip" r="12" fill="#FFF7E6"/>
+        <circle class="rip2" r="12" fill="#FFF7E6"/>
+      </g>
+    </g>
+    <rect x="40" y="14" width="260" height="54" rx="27" fill="none" stroke="#FFF7E6" stroke-opacity=".9" stroke-width="2"/>
+
+    <g transform="translate(78 29) scale(1.5)">
+      <path class="mark" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+    </g>
+    <text class="label" x="184" y="48" text-anchor="middle">all my repos</text>
+  </g>
+
+  <!-- little sparkles around the click point -->
+  <g transform="translate(228 44)">
+    <g class="spark" fill="#F7C8D3">
+      <circle cx="-30" cy="-34" r="3"/>
+      <circle cx="34" cy="-30" r="2.5"/>
+      <circle cx="42" cy="18" r="3"/>
+      <circle cx="-36" cy="26" r="2.5"/>
+    </g>
+  </g>
+
+  <!-- cursor that comes in and clicks -->
+  <g transform="translate(226 42)">
+    <g class="cur">
+      <g class="curtip">
+        <path d="M0 0 L0 20 L5 15 L9 24 L13 22 L9 13 L16 13 Z" fill="#FFF7E6" stroke="#2D3A47" stroke-width="1.6" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
