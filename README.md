@@ -32,22 +32,40 @@
 
 ## ⭐ Proyectos destacados
 
-<p align="center">
-  <a href="https://github.com/mimecaes/NetWall">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=mimecaes&repo=NetWall&bg_color=fff0f6&title_color=d6336c&icon_color=f783ac&text_color=5c3d4e&border_color=fcc2d7" />
-  </a>
-  <a href="https://github.com/mimecaes/NetShield">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=mimecaes&repo=NetShield&bg_color=f3f0ff&title_color=7048e8&icon_color=b197fc&text_color=5c3d4e&border_color=d0bfff" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/mimecaes/CodeBuddy">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=mimecaes&repo=CodeBuddy&bg_color=e6fcf5&title_color=0ca678&icon_color=63e6be&text_color=5c3d4e&border_color=96f2d7" />
-  </a>
-  <a href="https://github.com/mimecaes/auto-aseprite">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=mimecaes&repo=auto-aseprite&bg_color=fff9db&title_color=f08c00&icon_color=ffd43b&text_color=5c3d4e&border_color=ffec99" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧱 <a href="https://github.com/mimecaes/NetWall">NetWall</a></h3>
+      <p>Lenguaje para reglas de firewall que detecta errores lógicos: reglas contradictorias, redundantes o inalcanzables.</p>
+      <img src="https://img.shields.io/badge/C%23-fcc2d7?style=flat-square" /> <img src="https://img.shields.io/badge/Python-d0bfff?style=flat-square" />
+      <img src="https://img.shields.io/github/stars/mimecaes/NetWall?style=flat-square&color=f783ac&label=⭐" />
+      <img src="https://img.shields.io/github/last-commit/mimecaes/NetWall?style=flat-square&color=ffd8a8&label=actualizado" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/mimecaes/NetShield">NetShield</a></h3>
+      <p>Servidor proxy HTTP hecho en Python, con su propia interfaz web.</p>
+      <img src="https://img.shields.io/badge/Python-d0bfff?style=flat-square" /> <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-96f2d7?style=flat-square" />
+      <img src="https://img.shields.io/github/stars/mimecaes/NetShield?style=flat-square&color=f783ac&label=⭐" />
+      <img src="https://img.shields.io/github/last-commit/mimecaes/NetShield?style=flat-square&color=ffd8a8&label=actualizado" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/mimecaes/CodeBuddy">CodeBuddy</a></h3>
+      <p>Traductor de lenguaje natural a C++, con interfaz en Qt.</p>
+      <img src="https://img.shields.io/badge/C%2B%2B-fcc2d7?style=flat-square" /> <img src="https://img.shields.io/badge/Qt%20%2F%20QML-96f2d7?style=flat-square" />
+      <img src="https://img.shields.io/github/stars/mimecaes/CodeBuddy?style=flat-square&color=f783ac&label=⭐" />
+      <img src="https://img.shields.io/github/last-commit/mimecaes/CodeBuddy?style=flat-square&color=ffd8a8&label=actualizado" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖌️ <a href="https://github.com/mimecaes/auto-aseprite">auto-aseprite</a></h3>
+      <p>Automatización en Python para Aseprite y pixel art.</p>
+      <img src="https://img.shields.io/badge/Python-d0bfff?style=flat-square" />
+      <img src="https://img.shields.io/github/stars/mimecaes/auto-aseprite?style=flat-square&color=f783ac&label=⭐" />
+      <img src="https://img.shields.io/github/last-commit/mimecaes/auto-aseprite?style=flat-square&color=ffd8a8&label=actualizado" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -106,8 +124,8 @@
 ## 📊 Mis estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mimecaes&show_icons=true&hide_border=true&bg_color=fff0f6&title_color=d6336c&icon_color=f783ac&text_color=5c3d4e&title=Estadísticas%20✿" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mimecaes&layout=compact&hide_border=true&bg_color=f3f0ff&title_color=7048e8&text_color=5c3d4e&title=Lenguajes%20favoritos" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mimecaes&theme=default" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mimecaes&theme=default" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mimecaes&hide_border=true&background=fff0f6&ring=f783ac&fire=f06595&currStreakLabel=d6336c&sideLabels=5c3d4e&currStreakNum=5c3d4e&sideNums=5c3d4e&dates=a37b8c&locale=es" />
