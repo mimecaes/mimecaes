@@ -21,10 +21,12 @@
   <tr>
     <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/mimecaes/NetWall">NetWall</a></h3>
+      <a href="https://github.com/mimecaes/NetWall"><img width="100%" src="https://raw.githubusercontent.com/mimecaes/mimecaes/main/assets/netwall.png" alt="NetWall IDE simulation mode" /></a>
       <p>Firewall rule language that catches contradictory, redundant and unreachable rules.</p>
     </td>
     <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/mimecaes/NetShield">NetShield</a></h3>
+      <a href="https://github.com/mimecaes/NetShield"><img width="100%" src="https://raw.githubusercontent.com/mimecaes/mimecaes/main/assets/netshield.png" alt="NetShield monitoring dashboard" /></a>
       <p>HTTP proxy server in Python with its own web dashboard.</p>
     </td>
   </tr>
