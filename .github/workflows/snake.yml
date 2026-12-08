@@ -1,4 +1,4 @@
-name: snake 🐍 + stats ✿
+name: snake 🐍
 
 on:
   schedule:
@@ -14,14 +14,6 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - name: Tarjeta de estadísticas
-        run: python .github/scripts/stats.py
-        env:
-          GH_LOGIN: ${{ github.repository_owner }}
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
