@@ -10,7 +10,7 @@
 ### Tech stack
 
 <p align="center">
-  <img width="650" src="https://raw.githubusercontent.com/mimecaes/mimecaes/main/assets/tech-stack.svg" alt="Languages: C#, Python, C++. Web and APIs: HTML, CSS, Node.js, REST APIs. Databases: Oracle. Desktop and tools: Qt, Nix, Git, GitHub." />
+  <img src="https://raw.githubusercontent.com/mimecaes/mimecaes/main/assets/tech-stack.svg" alt="C#, Python, C++, HTML, CSS, Node.js, Oracle, Qt, Nix, Git, GitHub" />
 </p>
 
 ---
