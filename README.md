@@ -38,14 +38,14 @@
       <h3>🧱 <a href="https://github.com/mimecaes/NetWall">NetWall</a></h3>
       <p>Lenguaje para reglas de firewall que detecta errores lógicos: reglas contradictorias, redundantes o inalcanzables.</p>
       <img src="https://img.shields.io/badge/C%23-fcc2d7?style=flat-square" /> <img src="https://img.shields.io/badge/Python-d0bfff?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mimecaes/NetWall?style=flat-square&color=f783ac&label=⭐" />
+      <img src="https://img.shields.io/github/stars/mimecaes/NetWall?style=flat-square&color=f783ac&label=estrellas" />
       <img src="https://img.shields.io/github/last-commit/mimecaes/NetWall?style=flat-square&color=ffd8a8&label=actualizado" />
     </td>
     <td width="50%" valign="top">
       <h3>🛡️ <a href="https://github.com/mimecaes/NetShield">NetShield</a></h3>
       <p>Servidor proxy HTTP hecho en Python, con su propia interfaz web.</p>
       <img src="https://img.shields.io/badge/Python-d0bfff?style=flat-square" /> <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-96f2d7?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mimecaes/NetShield?style=flat-square&color=f783ac&label=⭐" />
+      <img src="https://img.shields.io/github/stars/mimecaes/NetShield?style=flat-square&color=f783ac&label=estrellas" />
       <img src="https://img.shields.io/github/last-commit/mimecaes/NetShield?style=flat-square&color=ffd8a8&label=actualizado" />
     </td>
   </tr>
@@ -54,14 +54,14 @@
       <h3>🤖 <a href="https://github.com/mimecaes/CodeBuddy">CodeBuddy</a></h3>
       <p>Traductor de lenguaje natural a C++, con interfaz en Qt.</p>
       <img src="https://img.shields.io/badge/C%2B%2B-fcc2d7?style=flat-square" /> <img src="https://img.shields.io/badge/Qt%20%2F%20QML-96f2d7?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mimecaes/CodeBuddy?style=flat-square&color=f783ac&label=⭐" />
+      <img src="https://img.shields.io/github/stars/mimecaes/CodeBuddy?style=flat-square&color=f783ac&label=estrellas" />
       <img src="https://img.shields.io/github/last-commit/mimecaes/CodeBuddy?style=flat-square&color=ffd8a8&label=actualizado" />
     </td>
     <td width="50%" valign="top">
       <h3>🖌️ <a href="https://github.com/mimecaes/auto-aseprite">auto-aseprite</a></h3>
       <p>Automatización en Python para Aseprite y pixel art.</p>
       <img src="https://img.shields.io/badge/Python-d0bfff?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mimecaes/auto-aseprite?style=flat-square&color=f783ac&label=⭐" />
+      <img src="https://img.shields.io/github/stars/mimecaes/auto-aseprite?style=flat-square&color=f783ac&label=estrellas" />
       <img src="https://img.shields.io/github/last-commit/mimecaes/auto-aseprite?style=flat-square&color=ffd8a8&label=actualizado" />
     </td>
   </tr>
