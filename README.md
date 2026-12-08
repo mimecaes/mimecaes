@@ -1,14 +1,7 @@
 <!-- Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F7C8D3,50:FFF7E6,100:A9B7C6&height=210&section=header&text=Hi!%20I'm%20Ximena&fontSize=48&fontColor=2D3A47&animation=fadeIn&desc=mimecaes%20•%20Costa%20Rica&descAlignY=72&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F7C8D3,50:FFF7E6,100:A9B7C6&height=140&section=header" />
 
 <p align="center">
-  <a href="https://github.com/mimecaes">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B46A72&center=true&vCenter=true&width=560&lines=Full-stack+software+developer;Network+security;Languages+and+compilers;Always+learning+something+new" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mimecaes&color=B46A72&style=flat-square&labelColor=2D3A47&label=profile+views" />
   <a href="https://mimecaes.github.io/mimeCV/"><img src="https://img.shields.io/badge/my%20CV-online-A9B7C6?style=flat-square&labelColor=2D3A47" /></a>
   <img src="https://img.shields.io/badge/location-Costa%20Rica-A8B58A?style=flat-square&labelColor=2D3A47" />
 </p>
@@ -103,8 +96,6 @@
 </p>
 
 ---
-
-## My stats
 
 <p align="center">
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mimecaes&theme=default&bg_color=FFF7E6&title_color=B46A72&text_color=2D3A47&icon_color=B46A72&border_color=F7C8D3&chart_color=A8B58A" />
