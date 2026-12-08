@@ -1,13 +1,6 @@
 <!-- Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F7C8D3,50:FFF7E6,100:A9B7C6&height=140&section=header" />
 
-<p align="center">
-  <a href="https://mimecaes.github.io/mimeCV/"><img src="https://img.shields.io/badge/my%20CV-online-A9B7C6?style=flat-square&labelColor=2D3A47" /></a>
-  <img src="https://img.shields.io/badge/location-Costa%20Rica-A8B58A?style=flat-square&labelColor=2D3A47" />
-</p>
-
----
-
 ### About me
 
 <p align="center">
